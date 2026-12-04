@@ -15,7 +15,7 @@
 
 | 編號 | 任務 | 署名 | 依賴 | 狀態 |
 |---|---|---|---|---|
-| T01 | 審 CW 第一批（`content/cw-deliverable-01.md`）：對照 docs/decisions.md 檢查紅線、照抄、規格數字與跨車重複，列出修改建議 | Claude | CW 回稿（已收到） | 完成（見 commit；結果 `content/cw-review-01.md`） |
+| T01 | 審 CW 第一批（`content/cw-deliverable-01.md`）：對照 docs/decisions.md 檢查紅線、照抄、規格數字與跨車重複，列出修改建議 | Claude | CW 回稿（已收到） | 完成（fdc731a；結果 `content/cw-review-01.md`） |
 | T02 | CW 初稿定案後，把文案寫回 Figma p.03–13、p.25，並更新 `content/deck-v2-snapshot.md` | Claude | T01、T13、T14、T15 | 待辦 |
 | T03 | 確認 DEVI+ 是否也有 USB-A 手機充電孔（目前預設兩台都有） | 使用者 | — | 待辦 |
 | T04 | 確認 DEVA+ 彩色液晶儀表顯示哪些內容（spec1 沒寫） | 使用者 | — | 待辦 |
