@@ -41,9 +41,11 @@ https://drive.google.com/drive/folders/1cLBkhtOge40Ka0Qc00TdQgeAu4czlfCn
 
 ```
 MY28 workbook/
-├── MY28 Momentum Workbook – Copywriter Brief      Google Doc（CW brief）
-├── MY28 Momentum Workbook – Copywriter Brief v2   Google Doc（使用者另存的 v2）
-├── MMT MY28  Workbook Pagination Draft.pdf        提案簡報匯出 PDF（brief 裡引用的版本）
+├── Draft/        Google Doc 草稿
+│   ├── MY28 Momentum Workbook – Copywriter Brief      CW brief
+│   └── MY28 Momentum Workbook – Copywriter Brief v2   使用者另存的 v2
+├── others/       其他檔案
+│   └── MMT MY28  Workbook Pagination Draft.pdf        提案簡報匯出 PDF（brief 裡引用的版本；待使用者手動移入，connector 無權移動）
 ├── sources/      規格與素材
 │   ├── Deva.png、Devi.png                        FTD 幾何圖（p.20）
 │   ├── DEVA.jpeg、Devi.jpg、Taggie (Scooter).png  車圖
