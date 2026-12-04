@@ -20,7 +20,7 @@ Momentum MY28 workbook（產品型錄）提案。新增 Mobility 類別三台車
 | 文字工作檔（.md / .csv / 腳本） | 本 repo，所有機器以 repo 為準 |
 | 提案簡報 | Figma（正本）；repo 放文字快照 |
 | CW brief | Google Doc（正本，使用者在編輯）；repo 放文字快照 |
-| 原始檔（.pptx / .pdf / .docx / 圖片） | 使用者電腦，不進 git（見 `.gitignore`） |
+| 原始檔、大型文件、產出檔（.pptx / .pdf / .docx / 圖片 / .html） | Google Drive「MY28 workbook」https://drive.google.com/drive/folders/1cLBkhtOge40Ka0Qc00TdQgeAu4czlfCn （`sources/`、`references/`、`outputs/`），不進 git |
 | 機密檔 | 永遠不進 repo，也不把內容轉述進 repo |
 
 ## 工具權限
@@ -74,3 +74,5 @@ docs/sources.md         正本位置、Figma 節點、原始檔清單
 content/                Figma 簡報與 CW brief 的文字快照、Espresso E+ 資料整理
 reference/              tagline 字庫
 ```
+
+Google Drive「MY28 workbook」結構與檔案清單見 [docs/sources.md](docs/sources.md)。在 repo 裡引用 Drive 檔案時寫 Drive 相對路徑，例如 `Drive: sources/Deva.png`。
