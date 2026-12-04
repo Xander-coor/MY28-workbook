@@ -5,8 +5,8 @@
 ## 目前進度
 
 - **提案簡報（Figma p.00–27）**：p.03–13、p.25 已逐頁 review 定案（內容見 `content/deck-v2-snapshot.md`）。規格頁 14–20 依 spec1 完成，不再動。
-- **CW brief（Google Doc）**：已完成並排版，範圍 p.03–13、p.25。Key features 標示 on hold。
-- **CW 聯絡**：使用者負責寄信；尚未收到 CW 回稿。
+- **CW brief（Google Doc）**：已完成並排版，範圍 p.03–13、p.25。Key features 標示 on hold。正本是原版（16oSuc…），已寄給 CW。
+- **CW 聯絡**：使用者已寄出 brief；尚未收到 CW 回稿。
 - **其他**：p.21 配件、p.22 E-bike section tagline、p.26–27 尚未處理；Figma 其他舊頁面不更新。
 
 ## 任務看板
@@ -25,7 +25,7 @@
 | T08 | Espresso E+：補 Ease 300 最大扭力與日本版續航（p.26 placeholder）；換成日本版車圖 | 使用者 | — | 待辦 |
 | T10 | 手動上傳到 Drive：spec1.pptx → `sources/`；VIDA、AnyTour AT／ATX launch book → `references/`（超過 connector 上限） | 使用者 | — | 完成（使用者 2026-12-04）|
 | T12 | 把 Drive 根目錄的 `MMT MY28  Workbook Pagination Draft.pdf` 移進 `others/`（connector 無權移動非它建立的檔） | 使用者 | — | 完成（使用者 2026-12-04）|
-| T11 | 確認 CW brief 正本是原版還是 v2（Drive 裡兩份都在）；確認後 Claude 更新 `content/cw-brief-snapshot.md` | 使用者 → Claude | — | 待辦 |
+| T11 | 確認 CW brief 正本是原版還是 v2（Drive 裡兩份都在）；確認後 Claude 更新 `content/cw-brief-snapshot.md` | 使用者 → Claude | — | 完成（正本 = 原版；快照已更新）|
 | T09 | DEVI+、Taggie 的 product tagline 定案（CW 推薦後由使用者決定），再寫回 Figma p.08、p.11 | 使用者 → Claude | CW 回稿 | 待辦 |
 
 ## 已知小問題（不影響 CW）
@@ -37,6 +37,7 @@
 
 ## 交接紀錄
 
+- 2026-12-04 Claude（公司 Windows）：使用者確認 CW brief 正本是原版（已寄給 CW）；重新匯出 `content/cw-brief-snapshot.md`，T11 完成。
 - 2026-12-04 Claude（公司 Windows）：確認 Drive 檔案到位（spec1、VIDA、AnyTour AT／ATX、Pagination Draft 已歸位），T10、T12 完成。
 - 2026-12-04 Claude（公司 Windows）：建立 Google Drive 結構（sources／references／outputs）並上傳素材；4 個大檔待使用者手動上傳（T10）；CW brief 有兩份待確認（T11）。
 - 2026-12-04 Claude（公司 Windows）：建立 repo，放入規則、決策、正本索引與 Figma / Google Doc 文字快照。下一步等 CW 回稿（T01）。

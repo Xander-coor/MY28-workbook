@@ -7,7 +7,7 @@ repo 只放文字檔。設計稿、文件正本與原始檔在下列位置；沒
 | 內容 | 位置 | 誰能改 |
 |---|---|---|
 | 提案簡報（workbook 每頁版面與文字） | Figma file `7GTFCV1LaZyqvugTWBq1eG`，page `78:3`「Proposal deck v2 (Option A)」 https://www.figma.com/design/7GTFCV1LaZyqvugTWBq1eG | Claude（Figma MCP）或使用者 |
-| 給 copywriter 的 brief | Google Doc https://docs.google.com/document/d/16oSucLotqvhUcP13xGeknLH905l26MpxSRexfa0guNc/edit （另有使用者建立的 v2：https://docs.google.com/document/d/1tqA-MikrgFlEx0mi4VyA9hDc8x92rj9Yf9hgSerXuBg/edit ，哪份是正本待使用者確認） | 使用者；Claude（Google Docs connector，只能在原文件上改） |
+| 給 copywriter 的 brief | Google Doc https://docs.google.com/document/d/16oSucLotqvhUcP13xGeknLH905l26MpxSRexfa0guNc/edit （正本，即 2026-11-25 寄給 CW 的版本；Drive `Draft/` 裡的 v2 不是正本） | 使用者；Claude（Google Docs connector，只能在原文件上改） |
 | 規格 | `MY28 Mobility Lineup workbook spec1.pptx`（Drive `sources/`）；DEVA+ / DEVI+ 文字轉錄在競品分析 repo `Xander-coor/mobility-competitor-analysis` 的 `sources/momentum/MY28-Mobility-Lineup-spec1.md` | 使用者 |
 
 快照：`content/deck-v2-snapshot.md`（Figma 文字）、`content/cw-brief-snapshot.md`（Google Doc 文字）。
@@ -42,8 +42,8 @@ https://drive.google.com/drive/folders/1cLBkhtOge40Ka0Qc00TdQgeAu4czlfCn
 ```
 MY28 workbook/
 ├── Draft/        Google Doc 草稿
-│   ├── MY28 Momentum Workbook – Copywriter Brief      CW brief
-│   └── MY28 Momentum Workbook – Copywriter Brief v2   使用者另存的 v2
+│   ├── MY28 Momentum Workbook – Copywriter Brief      CW brief（正本，已寄給 CW）
+│   └── MY28 Momentum Workbook – Copywriter Brief v2   使用者另存的 v2（非正本）
 ├── others/       其他檔案
 │   └── MMT MY28  Workbook Pagination Draft.pdf        提案簡報匯出 PDF（brief 裡引用的版本）
 ├── sources/      規格與素材

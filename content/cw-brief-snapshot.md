@@ -1,7 +1,7 @@
 # CW brief snapshot (Google Doc)
 
-> 來源：Google Doc（正本，使用者編輯中）https://docs.google.com/document/d/16oSucLotqvhUcP13xGeknLH905l26MpxSRexfa0guNc/edit
-> 快照時間：2026-11-25（排版後）。==黃底== 表示 copywriter 要交的內容。正本有變動時以 Google Doc 為準。
+> 正本（2026-11-25 寄給 copywriter 的版本）：https://docs.google.com/document/d/16oSucLotqvhUcP13xGeknLH905l26MpxSRexfa0guNc/edit
+> 快照時間：2026-12-04。==黃底== 表示 copywriter 要交的內容。正本有變動時以 Google Doc 為準。
 
 ## MY28 Momentum Workbook Copy Brief
 
