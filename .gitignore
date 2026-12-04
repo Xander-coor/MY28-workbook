@@ -1,0 +1,25 @@
+# Source and binary files stay on the user's machines, never in git
+*.pdf
+*.pptx
+*.ppt
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.mov
+*.zip
+# Confidential files (any file whose name starts with (密))
+(密)*
+*密*
+# Machine-specific
+.DS_Store
+Thumbs.db
+.env
+.claude/settings.local.json
+.codex/
+.vscode/
