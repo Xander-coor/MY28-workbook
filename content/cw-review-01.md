@@ -1,84 +1,108 @@
-# CW deliverable 01 審稿（T01）
+# CW deliverable 01 對照 brief（T01）
 
-> 審稿對象：`content/cw-deliverable-01.md`（JK copywriter，2026-12-04）。
-> 對照：`docs/decisions.md`、`content/cw-brief-snapshot.md`、`content/deck-v2-snapshot.md`（spec1 數字）、Drive `references/` 的 VIDA launch book、AnyTour AT／ATX launch book、MY26 workbook。
-> 審稿：Claude，2026-12-04。等級：**A** 違反已定案規則或與規格不符，必改；**B** 跨車重複或用字一致性，建議改；**C** 小問題或需要使用者決定。
+> 只比對兩份文件：brief `content/cw-brief-snapshot.md`（2026-11-25 寄給 CW 的版本）與 CW 回稿 `content/cw-deliverable-01.md`（2026-12-04）。檢查標準只用 brief 自己寫的規則與各欄說明。
+> 審稿：Claude，2026-12-04。
 
-## 總評
+## 總覽
 
-- 紅線：沒有價格或內部數字，沒有「可開通」字樣，沒有載人暗示。DEVA+ 的 extended seat 寫成「room to stretch out」，主語是騎士本人，沒有問題。
-- 照抄：和 VIDA、AnyTour、MY26 逐句比對過，沒有照抄的句子。只有標題句型「… with the all-new X」和 VIDA 的「Rediscover your city with the all-new Vida E+」同一個結構，見 B5。
-- 字數：p.03 intro 85 字（要求 80–100）；p.06 三個 value 分別 53／47／48 字（要求 40–60）。都符合。
-- 最大的問題在 tagline 與 positioning（A1–A3），其次是 P mode 的描述可能和實際功能不符（A4）。
-- CW 沒有交 p.09、p.12、p.25（p.25 的頁面標題仍是 [to propose]），需要追問（C1）。
+| 頁 | CW 有沒有動 | 符合 brief 要求 | 要處理 |
+|---|---|---|---|
+| 03 | 新寫 intro 和 section tagline | 是 | — |
+| 04 | positioning 三句全換；highlights 改條列並增刪項目 | 大致符合 | positioning 和 product tagline 一模一樣；highlights 刪掉幾項 |
+| 05 | 換掉 working tagline，新增 3 個候選 | 部分 | 新 tagline 沒有帶到 smart control |
+| 06 | headline、overview、三個 value 全改 | 是（字數 53／47／48） | 和 p.09 草稿有幾句太像 |
+| 07／10／13 | 沒動 | 是（brief 寫 on hold） | p.07 的 linked values 還是舊標題 |
+| 08 | 提案 tagline，新增 6 個候選 | 部分 | 沒有帶到 light |
+| 09 | 沒動 | — | 要問 CW |
+| 11 | 提案 tagline，新增 2 個候選 | 是 | — |
+| 12 | 沒動 | — | 要問 CW |
+| 25 | 沒動，頁面標題仍是 [to propose] | 否 | 要追 CW 交稿 |
 
-## A. 必改
+## 逐頁對照
 
-**A1　Tagline 形式不符：三句都是短句堆疊**
-- `All style. Zero sweat.`、`Sleek look. Smooth twist.`、`Sit or stand. Fold and go.` 都是「兩個短句並列」。decisions §5 規定：一句順口、3–5 字的完整句，不要短句堆疊。
-- CW 顯然是刻意讓三台用同一個句型，當成一個家族。是否接受這個方向，要使用者決定（見 C2）。如果維持原規則，候選裡比較符合的是 DEVI+ 的 `Twist and glide`（祈使完整句，又和 twist-and-go 的說法呼應）、TAGGIE 的 `Made for the trips in between`、DEVA+ 的 `Styled for the streets`（分詞片語，不算完整句）。
+### p.03 Mobility section cover
+- **Category intro**：brief 是 [to write]，CW 寫了 85 字（brief 要求 80–100）。三台各一句，有家族感，符合「presents 3 models together as one family」。「who they are for」著墨較少，只有 `Pick the one that suits your style, your routine and how you move.` 一句帶到。
+- **Section tagline**：`Make light work of your city`。brief 規定要涵蓋三台、不能和 product tagline 重複，兩項都符合。
 
-**A2　DEVI+ tagline 用了 sleek**
-- decisions §5：tagline 不直接用 sleek／tech／show 這類字。`Sleek look. Smooth twist.`、`Sleek, with a twist`、`Sleek lines. Smooth glide.` 都踩線。
+### p.04 Lineup overview
+- **Positioning**：brief 草稿 → CW
+  - DEVA+：Your go-to wheels, styled your way. → **All style. Zero sweat.**
+  - DEVI+：Chic, refined city glider. → **Sleek look. Smooth twist.**
+  - TAGGIE：New kind of ride. Sit or stand, made for your last-mile trips. → **Sit or stand. Fold and go.**
+- 問題 1：三句和 CW 在 p.05／08／11 提的 product tagline 一字不差，同一句會在 p.04 和 key visual 頁各出現一次。
+- 問題 2：brief 開頭的 Model voices（非黃底的固定內容）還列著舊 positioning，和 p.04 對不起來。
+- **Design highlights**：brief 的逗號串改成條列，加了 range 星號註解（符合 brief「range 用軟性說法」）。各項增刪如下：
 
-**A3　p.04 Positioning 被換成 tagline**
-- decisions §4：Positioning 講「這台車是什麼角色」，不是外觀形容詞。CW 把三台的 positioning 全部換成和 p.05／08／11 相同的 tagline，結果 p.04 和 key visual 頁重複，`Sleek look. Smooth twist.` 也是外觀描述。
-- 建議：p.04 positioning 保留已定案的三句（Your go-to wheels, styled your way. / Chic, refined city glider. / New kind of ride. Sit or stand, made for your last-mile trips.）。CW 的 design highlights 條列可以採用，但要改 A5。
+| | 新增 | 刪除 |
+|---|---|---|
+| DEVA+ | Tap-to-start NFC with hill hold and P mode | comfort geometry、twist throttle |
+| DEVI+ | Low step-through design | twist throttle |
+| TAGGIE | approx. 12 kg、walk assist | sit-or-stand riding、262 / 572 W hub motor |
 
-**A4　P mode 寫成「停車就固定住車」，和規格不符**
-- spec1（p.16）：P mode 是「靜止 60 秒後」進入。CW 的 DEVA+ V1 寫 `P mode holds the bike in place whenever you stop`，我們原本的 DEVI+ V3 草稿寫 `At a red light or a quick stop, P mode keeps the bike in place`，兩句都暗示每次停車立刻生效，而且是把車固定住。
-- 一般電動機車的 P mode 是鎖住油門、避免誤催，不是駐車煞車；把車穩住的是 hill hold。需要使用者確認 P mode 實際做什麼（新任務 T14）。確認之前，兩頁都先改成不會誤導的寫法，例如 DEVA+：`Leave it parked for a minute and P mode locks the throttle, so a stray twist won't send you rolling.`（以「鎖油門」為前提，確認後再定）。
+- TAGGIE 拿掉的 sit-or-stand，正是 brief Model voices 裡 TAGGIE 的核心描述（ride it sitting or standing）。
+- DEVI+ `Sleek frame with a stylish design`：sleek 和 stylish 意思重複；brief 原本是 Sleek finish and frame styling。
 
-**A5　DEVI+ highlight 用了 stylish**
-- `Sleek frame with a stylish design`：decisions §4 規定 DEVI+ 不再用 stylish，而且 sleek 和 stylish 意思重複。建議改成 `Sleek finish and refined frame lines`。
+### p.05 DEVA+ key visual
+- **Tagline**：brief 的 working tagline `Style your rides smart` → CW `All style. Zero sweat.`，並標成 current working tagline。
+- brief 的 angle 是「style plus smart control, convenient and worry-free」。新句子有 style 和輕鬆（zero sweat），沒有 smart control。
+- **新增候選**：Ride easy. Stand out. / Street style. Stand out / Styled for the streets。前兩個都用 Stand out，重疊。brief 原有的 10 個候選 CW 沒有評論。
 
-## B. 建議改
+### p.06 Why DEVA+
+| 欄位 | brief 草稿 | CW |
+|---|---|---|
+| Opening headline | Take on your city with the all-new DEVA+ | Meet the all-new DEVA+ – street-ready, every ride |
+| Value 1 title | Ride with confidence | Hills and stops, sorted |
+| Value 2 title | Comfort on every ride | Settle in and cruise |
+| Value 3 title | Carry your everyday | Built for the day ahead |
 
-**B1　sweat 在全書出現太多次**
-- p.03 `no pedalling, no sweat`；p.04／05 DEVA+ `Zero sweat`；p.06 V2 `go – no sweat –`；p.12 TAGGIE V2 標題 `Quick hops, zero sweat`（我們的草稿，CW 沒改）。
-- 如果 DEVA+ 採用 `All style. Zero sweat.`，sweat 就專屬 DEVA+：TAGGIE V2 標題要換掉，p.03 和 p.06 V2 也拿掉 no sweat。
+- Overview 和三段內文都是重寫。字數 53／47／48，符合 40–60；各段 Features 列的功能都有寫進去。
+- CW 也改了 Features 這行固定內容：V1 `NFC keyless` → `NFC keyless start`；V2 `upright riding posture, one-fit-all geometry` → `Upright riding position · Adaptable comfort geometry`。brief 定義 Features 是固定內容，這兩處要你決定接不接受。
 
-**B2　Cruise control 句子 DEVA+／DEVI+ 幾乎一樣**
-- DEVA+ V2：`let cruise control hold your pace on longer, clear stretches`
-- DEVI+ V2：`Cruise control takes over on long, straight stretches`
-- 建議 DEVA+ 改成 `…then let cruise control hold your pace once the road opens up.`
+### p.07／10／13 Key features
+- CW 照 brief on hold，沒動。
+- p.07 分組下的 linked values 還是 p.06 的舊標題（Carry your everyday · Comfort on every ride／Ride with confidence）。p.06 標題定案後要跟著改。
 
-**B3　P mode 句子 DEVA+／DEVI+ 都寫「the bike in place」**
-- 隨 A4 一起改，兩台用不同的說法。
+### p.08 DEVI+ key visual
+- **Tagline**：brief 是 [to recommend or propose] → CW 提 `Sleek look. Smooth twist.`
+- brief 的 angle 是「chic, refined and light, with youthful attitude」。這句有 refined 的感覺，light 和 youthful attitude 比較弱。
+- **新增候選**：Sleek, with a twist / Twist and glide / Chic, with a twist / Sleek lines. Smooth glide. / Polished look. Effortless ride. / City glider.（Twist and glide 在稿中重複列了兩次）。brief 原有候選沒有評論。
 
-**B4　NFC 開場兩台太像**
-- DEVA+ V1 `One tap of your card and you're off.`／DEVI+ V2 `Tap your card and go.`。DEVI+ 這句是我們的草稿；如果 CW 會回頭寫 p.09，請 CW 一併換掉。
+### p.09 Why DEVI+
+- 和 brief 一字不差。brief 要求「Please do not reuse page 06 sentences」。p.06 被 CW 改寫後，兩頁還有幾句太像，見下方「跨車重複」。
 
-**B5　三個 Why 頁標題同一個句型**
-- `Meet the all-new DEVA+ – …`、`Ride light, live easy with the all-new DEVI+`、`Fold it, carry it, go with the all-new TAGGIE`。後兩句（我們的草稿）和 VIDA 的 `Rediscover your city with the all-new Vida E+` 同一個結構。不算照抄，但三台都用 all-new 有點重複。建議只留一台用 all-new。
+### p.11 TAGGIE key visual
+- **Tagline**：brief 是 [to recommend or propose] → CW 提 `Sit or stand. Fold and go.`，符合 angle（new kind of ride, light, foldable, quick）。
+- **新增候選**：Sit. Stand. Fold. Go / Made for the trips in between.（稿中用「-」連在一起，不確定是一個還是兩個候選）。
 
-**B6　英式與美式拼法混用**
-- CW 用英式：colourways、colours、pedalling、magnesium-aluminium（另有我們草稿裡的 car park、car boot）。brief p.25 和 Momentum 過去的 launch book 都用美式（color、aluminum、pedaling）。建議全書統一用美式：colorways、colors、pedaling、magnesium-aluminum、parking lot、trunk。
+### p.12 Why TAGGIE
+- 和 brief 一字不差。
 
-**B7　DEVA+ 的 working tagline 被替換**
-- decisions §5 的 working tagline 是 `Style your rides smart`。CW 把 `All style. Zero sweat.` 標成 current working tagline，原本那句沒有保留，也沒有說明。要不要換由使用者決定（C2）。
+### p.25 Espresso E+
+- 和 brief 一字不差，頁面標題仍是 [to propose, in the spirit of 1 + 1 > 2]。這頁是 brief 明確要 CW 交的。
 
-## C. 小問題與待決定
+## 跨車重複（brief 一般規則：minimize reuse of the same sentences across models）
 
-**C1　CW 沒交的部分**
-- p.09 Why DEVI+、p.12 Why TAGGIE 和 brief 一字不差；p.25 頁面標題仍是 [to propose]，六張卡片也沒改。要問 CW：是同意草稿，還是還沒寫？
+| 內容 | DEVA+（p.06，CW 新稿） | 另一台（brief 草稿，CW 沒改） |
+|---|---|---|
+| Cruise control | hold your pace on longer, clear stretches | DEVI+：takes over on long, straight stretches |
+| P mode | holds the bike in place whenever you stop | DEVI+：keeps the bike in place |
+| NFC | One tap of your card and you're off. | DEVI+：Tap your card and go. |
+| Hill hold | hill hold steadies you | DEVI+：Hill hold keeps you steady |
+| sweat | tagline Zero sweat、V2 no sweat、p.03 no sweat | TAGGIE p.12 V2 標題：Quick hops, zero sweat |
 
-**C2　需要使用者決定**
-- 三台 tagline 要不要接受 CW 的「X. Y.」家族句型（A1、B7）。
-- 型號寫法：brief 和 CW 用 `TAGGIE`（全大寫），Figma 用 `Taggie`。T02 寫回 Figma 前要先定。
+如果 DEVA+ 用 `All style. Zero sweat.`，TAGGIE 的 V2 標題就要換。
 
-**C3　Key features 頁的 linked value 名稱要跟著改**
-- CW 換了 DEVA+ 三個 value 標題（Hills and stops, sorted／Settle in and cruise／Built for the day ahead），但 p.07 分組下的 linked values 還寫舊標題（Ride with confidence／Comfort on every ride／Carry your everyday）。定案後 T02 一起改 Figma 和 brief。
+## 格式與一致性
 
-**C4　其他**
-- p.03 section tagline `Make light work of your city`：可用（make light work of = 輕鬆搞定）。但 light 也可能被讀成「輕量」，DEVA+ 有 55 kg，請使用者確認能接受。
-- p.04 TAGGIE highlights 拿掉了 262／572 W 和 sit-or-stand，加了 walk assist。sit-or-stand 是 TAGGIE 的核心賣點，建議放回來（可以和 folding 合成一條）。
-- p.12 TAGGIE V2 `your phone tops up on the way`：USB-C 只有 5V／0.5A（約 2.5 W），寫「tops up」有點誇大。建議改成 `keep your phone topped up` 或乾脆刪掉。
-- 破折號：CW 用前後空一格的短破折號（–），p.25 用不空格的長破折號（—）。全書統一一種。
+- 三個 product tagline 都是「X. Y.」兩段式，看得出是刻意做成家族句型。
+- 拼法混用：CW 用英式（colourways、colours、pedalling、magnesium-aluminium），brief p.25 用美式（pedaling），brief p.04 寫 colors。要統一一種。
+- 破折號：CW 用前後空一格的短破折號（–），brief p.25 用長破折號（—）。
+- 漏標點：`All style. Zero sweat/ Ride easy…`、`Street style. Stand out`。
 
-## 可直接採用
+## 要回給 CW 的問題
 
-- p.03 category intro（85 字，三台各有一句，結尾 Go your way.）。
-- p.04 design highlights 改條列，加上 range 星號註解（要修 A5，TAGGIE 一條見 C4）。
-- p.06 DEVA+ overview 與三個 value 內文（要修 A4、B1、B2）。三個新標題比原本的有個性，符合 DEVA+ 潮、有個性的語氣。
-- p.11 候選 `Made for the trips in between`。
+1. p.09、p.12：是同意草稿，還是還沒寫？
+2. p.25：頁面標題還沒交。
+3. p.04 positioning 和 product tagline 用同一句，是刻意的嗎？
+4. p.06 改了 Features 這行固定內容（NFC keyless start、Adaptable comfort geometry），是建議改用這個說法嗎？
+5. p.11 的 `Sit. Stand. Fold. Go - Made for the trips in between.` 是一個候選還是兩個？
