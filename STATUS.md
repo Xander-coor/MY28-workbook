@@ -6,7 +6,7 @@
 
 - **提案簡報（Figma p.00–27）**：p.03–13、p.25 已逐頁 review 定案（內容見 `content/deck-v2-snapshot.md`）。規格頁 14–20 依 spec1 完成，不再動。
 - **CW brief（Google Doc）**：已完成並排版，範圍 p.03–13、p.25。Key features 標示 on hold。正本是原版（16oSuc…），已寄給 CW。
-- **CW 聯絡**：使用者已寄出 brief；尚未收到 CW 回稿。
+- **CW 聯絡**：2026-12-04 收到第一批 deliverable（`content/cw-deliverable-01.md`，原檔在 Drive `Draft/`）。p.03–06、08、11 有改寫；09、12、25 未改；Key features 照 on hold。
 - **其他**：p.21 配件、p.22 E-bike section tagline、p.26–27 尚未處理；Figma 其他舊頁面不更新。
 
 ## 任務看板
@@ -15,7 +15,7 @@
 
 | 編號 | 任務 | 署名 | 依賴 | 狀態 |
 |---|---|---|---|---|
-| T01 | 收到 CW 初稿後，對照 docs/decisions.md 審稿（紅線、照抄、規格數字），列出修改建議 | Claude | CW 回稿 | 待辦 |
+| T01 | 審 CW 第一批（`content/cw-deliverable-01.md`）：對照 docs/decisions.md 檢查紅線、照抄、規格數字與跨車重複，列出修改建議 | Claude | CW 回稿（已收到） | 待辦 |
 | T02 | CW 初稿定案後，把文案寫回 Figma p.03–13、p.25，並更新 `content/deck-v2-snapshot.md` | Claude | T01 | 待辦 |
 | T03 | 確認 DEVI+ 是否也有 USB-A 手機充電孔（目前預設兩台都有） | 使用者 | — | 待辦 |
 | T04 | 確認 DEVA+ 彩色液晶儀表顯示哪些內容（spec1 沒寫） | 使用者 | — | 待辦 |
@@ -37,6 +37,7 @@
 
 ## 交接紀錄
 
+- 2026-12-04 Claude（公司 Windows）：CW 第一批 deliverable 上傳 Drive `Draft/`，轉錄為 `content/cw-deliverable-01.md`（含改動範圍表）。T01 可開始。
 - 2026-12-04 Claude（公司 Windows）：使用者確認 CW brief 正本是原版（已寄給 CW）；重新匯出 `content/cw-brief-snapshot.md`，T11 完成。
 - 2026-12-04 Claude（公司 Windows）：確認 Drive 檔案到位（spec1、VIDA、AnyTour AT／ATX、Pagination Draft 已歸位），T10、T12 完成。
 - 2026-12-04 Claude（公司 Windows）：建立 Google Drive 結構（sources／references／outputs）並上傳素材；4 個大檔待使用者手動上傳（T10）；CW brief 有兩份待確認（T11）。

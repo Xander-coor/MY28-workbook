@@ -43,7 +43,8 @@ https://drive.google.com/drive/folders/1cLBkhtOge40Ka0Qc00TdQgeAu4czlfCn
 MY28 workbook/
 ├── Draft/        Google Doc 草稿
 │   ├── MY28 Momentum Workbook – Copywriter Brief      CW brief（正本，已寄給 CW）
-│   └── MY28 Momentum Workbook – Copywriter Brief v2   使用者另存的 v2（非正本）
+│   ├── MY28 Momentum Workbook – Copywriter Brief v2   使用者另存的 v2（非正本）
+│   └── Copy of MY28 Momentum Workbook_JK copywriter.docx   CW 第一批 deliverable（2026-12-04；轉錄見 content/cw-deliverable-01.md）
 ├── others/       其他檔案
 │   └── MMT MY28  Workbook Pagination Draft.pdf        提案簡報匯出 PDF（brief 裡引用的版本）
 ├── sources/      規格與素材
