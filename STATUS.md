@@ -23,8 +23,8 @@
 | T06 | Key features（p.07、10、13）細節確定後，通知 CW 寫 title 與 description | 使用者 | 規格 TBC 項目確認 | 待辦 |
 | T07 | 提供 p.21 配件清單（名稱、料號、功能、規格）；決定 Taggie 是否有配件 | 使用者 | — | 待辦 |
 | T08 | Espresso E+：補 Ease 300 最大扭力與日本版續航（p.26 placeholder）；換成日本版車圖 | 使用者 | — | 待辦 |
-| T10 | 手動上傳到 Drive：spec1.pptx → `sources/`；VIDA、AnyTour AT／ATX launch book → `references/`（超過 connector 上限） | 使用者 | — | 待辦 |
-| T12 | 把 Drive 根目錄的 `MMT MY28  Workbook Pagination Draft.pdf` 移進 `others/`（connector 無權移動非它建立的檔） | 使用者 | — | 待辦 |
+| T10 | 手動上傳到 Drive：spec1.pptx → `sources/`；VIDA、AnyTour AT／ATX launch book → `references/`（超過 connector 上限） | 使用者 | — | 完成（使用者 2026-12-04）|
+| T12 | 把 Drive 根目錄的 `MMT MY28  Workbook Pagination Draft.pdf` 移進 `others/`（connector 無權移動非它建立的檔） | 使用者 | — | 完成（使用者 2026-12-04）|
 | T11 | 確認 CW brief 正本是原版還是 v2（Drive 裡兩份都在）；確認後 Claude 更新 `content/cw-brief-snapshot.md` | 使用者 → Claude | — | 待辦 |
 | T09 | DEVI+、Taggie 的 product tagline 定案（CW 推薦後由使用者決定），再寫回 Figma p.08、p.11 | 使用者 → Claude | CW 回稿 | 待辦 |
 
@@ -37,5 +37,6 @@
 
 ## 交接紀錄
 
+- 2026-12-04 Claude（公司 Windows）：確認 Drive 檔案到位（spec1、VIDA、AnyTour AT／ATX、Pagination Draft 已歸位），T10、T12 完成。
 - 2026-12-04 Claude（公司 Windows）：建立 Google Drive 結構（sources／references／outputs）並上傳素材；4 個大檔待使用者手動上傳（T10）；CW brief 有兩份待確認（T11）。
 - 2026-12-04 Claude（公司 Windows）：建立 repo，放入規則、決策、正本索引與 Figma / Google Doc 文字快照。下一步等 CW 回稿（T01）。

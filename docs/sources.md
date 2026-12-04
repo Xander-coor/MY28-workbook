@@ -8,7 +8,7 @@ repo 只放文字檔。設計稿、文件正本與原始檔在下列位置；沒
 |---|---|---|
 | 提案簡報（workbook 每頁版面與文字） | Figma file `7GTFCV1LaZyqvugTWBq1eG`，page `78:3`「Proposal deck v2 (Option A)」 https://www.figma.com/design/7GTFCV1LaZyqvugTWBq1eG | Claude（Figma MCP）或使用者 |
 | 給 copywriter 的 brief | Google Doc https://docs.google.com/document/d/16oSucLotqvhUcP13xGeknLH905l26MpxSRexfa0guNc/edit （另有使用者建立的 v2：https://docs.google.com/document/d/1tqA-MikrgFlEx0mi4VyA9hDc8x92rj9Yf9hgSerXuBg/edit ，哪份是正本待使用者確認） | 使用者；Claude（Google Docs connector，只能在原文件上改） |
-| 規格 | `MY28 Mobility Lineup workbook spec1.pptx`（使用者電腦；待上傳 Drive `sources/`）；DEVA+ / DEVI+ 文字轉錄在競品分析 repo `Xander-coor/mobility-competitor-analysis` 的 `sources/momentum/MY28-Mobility-Lineup-spec1.md` | 使用者 |
+| 規格 | `MY28 Mobility Lineup workbook spec1.pptx`（Drive `sources/`）；DEVA+ / DEVI+ 文字轉錄在競品分析 repo `Xander-coor/mobility-competitor-analysis` 的 `sources/momentum/MY28-Mobility-Lineup-spec1.md` | 使用者 |
 
 快照：`content/deck-v2-snapshot.md`（Figma 文字）、`content/cw-brief-snapshot.md`（Google Doc 文字）。
 
@@ -45,8 +45,9 @@ MY28 workbook/
 │   ├── MY28 Momentum Workbook – Copywriter Brief      CW brief
 │   └── MY28 Momentum Workbook – Copywriter Brief v2   使用者另存的 v2
 ├── others/       其他檔案
-│   └── MMT MY28  Workbook Pagination Draft.pdf        提案簡報匯出 PDF（brief 裡引用的版本；待使用者手動移入，connector 無權移動）
+│   └── MMT MY28  Workbook Pagination Draft.pdf        提案簡報匯出 PDF（brief 裡引用的版本）
 ├── sources/      規格與素材
+│   ├── MY28 Mobility Lineup workbook spec1.pptx    規格正本
 │   ├── Deva.png、Devi.png                        FTD 幾何圖（p.20）
 │   ├── DEVA.jpeg、Devi.jpg、Taggie (Scooter).png  車圖
 │   ├── momentum-espresso-e-zh-tw-3968.pdf         Espresso E+ 台灣版規格表
@@ -54,12 +55,15 @@ MY28 workbook/
 │   └── 20261111 GJ和GTS Espresso專案電控資料_建紅.pdf
 ├── references/   格式與文風參考
 │   ├── MY26_workbook_0111.docx                    CW brief 格式範本（黃底 = CW 產出）
+│   ├── VIDA_launch book_Jorge.pdf                 結構與文風參考（不可抄句）
+│   ├── MY27_AnyTour_Range_Launch_book_AT_version_Low-rez_Feb11.pdf
+│   ├── MY27_AnyTour_Range_Launch_book_ATX_version_Low-rez_Feb11.pdf
 │   └── momentum_brand guideline_2.0.pdf           品牌規範
 └── outputs/
     └── MY28_copywriter_brief (source).html        CW brief 原始 HTML（已被 Google Doc 取代，僅留存）
 ```
 
-**尚未上傳（超過 connector 上限，待使用者手動上傳）**：`MY28 Mobility Lineup workbook spec1.pptx`（規格正本，放 `sources/`）、`VIDA_launch book_Jorge.pdf`、`MY27_AnyTour_Range_Launch_book_AT_version_Low-rez_Feb11.pdf`、`MY27_AnyTour_Range_Launch_book_ATX_version_Low-rez_Feb11.pdf`（放 `references/`；結構與文風參考，不可抄句）。
+注意：使用者手動上傳的檔案，Claude 的 connector 只能讀、不能移動或刪除。
 
 **永遠不上傳**：`(密)_CE產開月會_261111_Final.pdf`（機密，只限 p70、p73，不得轉述到 repo 或 Drive）。
 
