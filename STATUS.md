@@ -1,6 +1,6 @@
 # STATUS
 
-最後更新：2026-12-04（Claude，公司 Windows）
+最後更新：2026-12-04（Claude，雲端）
 
 ## 目前進度
 
@@ -15,8 +15,8 @@
 
 | 編號 | 任務 | 署名 | 依賴 | 狀態 |
 |---|---|---|---|---|
-| T01 | 審 CW 第一批（`content/cw-deliverable-01.md`）：對照 docs/decisions.md 檢查紅線、照抄、規格數字與跨車重複，列出修改建議 | Claude | CW 回稿（已收到） | 進行中（Claude／雲端／2026-12-04） |
-| T02 | CW 初稿定案後，把文案寫回 Figma p.03–13、p.25，並更新 `content/deck-v2-snapshot.md` | Claude | T01 | 待辦 |
+| T01 | 審 CW 第一批（`content/cw-deliverable-01.md`）：對照 docs/decisions.md 檢查紅線、照抄、規格數字與跨車重複，列出修改建議 | Claude | CW 回稿（已收到） | 完成（見 commit；結果 `content/cw-review-01.md`） |
+| T02 | CW 初稿定案後，把文案寫回 Figma p.03–13、p.25，並更新 `content/deck-v2-snapshot.md` | Claude | T01、T13、T14、T15 | 待辦 |
 | T03 | 確認 DEVI+ 是否也有 USB-A 手機充電孔（目前預設兩台都有） | 使用者 | — | 待辦 |
 | T04 | 確認 DEVA+ 彩色液晶儀表顯示哪些內容（spec1 沒寫） | 使用者 | — | 待辦 |
 | T05 | 釐清 spec1 衝突：DEVA+ 最大載重（p15 寫 175 kg、p17 寫 TBC）；Taggie 前叉（剛性前叉 vs N/A） | 使用者 | — | 待辦 |
@@ -26,6 +26,9 @@
 | T10 | 手動上傳到 Drive：spec1.pptx → `sources/`；VIDA、AnyTour AT／ATX launch book → `references/`（超過 connector 上限） | 使用者 | — | 完成（使用者 2026-12-04）|
 | T12 | 把 Drive 根目錄的 `MMT MY28  Workbook Pagination Draft.pdf` 移進 `others/`（connector 無權移動非它建立的檔） | 使用者 | — | 完成（使用者 2026-12-04）|
 | T11 | 確認 CW brief 正本是原版還是 v2（Drive 裡兩份都在）；確認後 Claude 更新 `content/cw-brief-snapshot.md` | 使用者 → Claude | — | 完成（正本 = 原版；快照已更新）|
+| T13 | 看 `content/cw-review-01.md` 決定：tagline 要不要接受 CW 的「X. Y.」家族句型、DEVA+ 是否換掉 working tagline、型號寫 TAGGIE 還是 Taggie、拼法統一美式 | 使用者 | T01 | 待辦 |
+| T14 | 確認 DEVA+／DEVI+ 的 P mode 實際功能（鎖油門還是駐車）；spec1 只寫「靜止 60 秒後」 | 使用者 | — | 待辦 |
+| T15 | 回覆 CW：審稿意見（A1–A5、B 類）＋追問 p.09、p.12、p.25 頁面標題是同意草稿還是還沒寫 | 使用者 | T13 | 待辦 |
 | T09 | DEVI+、Taggie 的 product tagline 定案（CW 推薦後由使用者決定），再寫回 Figma p.08、p.11 | 使用者 → Claude | CW 回稿 | 待辦 |
 
 ## 已知小問題（不影響 CW）
@@ -37,6 +40,7 @@
 
 ## 交接紀錄
 
+- 2026-12-04 Claude（雲端）：T01 完成，審稿結果在 `content/cw-review-01.md`。必改 5 項（tagline 句型、DEVI+ 用 sleek／stylish、p.04 positioning 被換成 tagline、P mode 描述可能不符規格）；新增 T13–T15 給使用者。T02 等這三項。
 - 2026-12-04 Claude（公司 Windows）：CW 第一批 deliverable 上傳 Drive `Draft/`，轉錄為 `content/cw-deliverable-01.md`（含改動範圍表）。T01 可開始。
 - 2026-12-04 Claude（公司 Windows）：使用者確認 CW brief 正本是原版（已寄給 CW）；重新匯出 `content/cw-brief-snapshot.md`，T11 完成。
 - 2026-12-04 Claude（公司 Windows）：確認 Drive 檔案到位（spec1、VIDA、AnyTour AT／ATX、Pagination Draft 已歸位），T10、T12 完成。
